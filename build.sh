@@ -21,7 +21,7 @@ sprxlinker sapo3d_strip.elf
 rm -rf pkg
 mkdir -p pkg/USRDIR
 make_self_npdrm sapo3d_strip.elf pkg/USRDIR/EBOOT.BIN $CONTENTID
-sfo.py --title "Sapo 3D" --appid $APPID -f $PS3DEV/bin/sfo.xml pkg/PARAM.SFO
-pkg.py --contentid $CONTENTID pkg/ sapo3d.pkg
+sfo. --title "Sapo 3D" --appid $APPID -f $PS3DEV/bin/sfo.xml pkg/PARAM.SFO
+pkg. --contentid $CONTENTID pkg/ sapo3d.pkg
 
 echo "OK: sapo3d.pkg gerado"
